@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+# Do not commit any personal trading material or account exports:
+data/
+raw/
+backups/
+reports/
+*trading-journal*.csv
+*Trading_Journal*.xlsx
+*FTMO*.csv
+*broker*.csv
+*.mt4
+*.ex4
+# The only versioned observations are synthetic demo fixtures under demo_data/
